@@ -1,0 +1,23 @@
+{
+  "name": "agent-chat-app",
+  "version": "1.0.0",
+  "description": "Agent chat application powered by llm-guardrails",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev:backend": "node --watch server.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "NODE_ENV=production node server.js"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "llm-guardrails": "^0.7.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}
